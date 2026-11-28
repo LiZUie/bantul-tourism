@@ -695,17 +695,31 @@ a {
 
 .wb-spec-table th,
 .wb-spec-table td {
-  padding: 12px 0;
+  padding: 14px 20px 14px 0;
   border-bottom: 1px solid var(--line-soft);
   text-align: left;
   vertical-align: top;
   font-size: 0.925rem;
+  line-height: 1.5;
+}
+
+.wb-spec-table th:last-child,
+.wb-spec-table td:last-child {
+  padding-right: 0;
 }
 
 .wb-spec-table th {
-  width: 38%;
   color: var(--ink-muted);
   font-weight: 600;
+}
+
+.wb-spec-table tbody th {
+  width: 38%;
+}
+
+.wb-spec-table thead th {
+  color: var(--navy-900);
+  border-bottom: 1.5px solid var(--line-soft);
 }
 
 /* Deep Navy Footer (Screenshot 4) */

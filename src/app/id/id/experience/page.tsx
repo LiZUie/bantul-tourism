@@ -145,7 +145,7 @@ export default function ExperiencePage() {
               })}
             </div>
 
-            <div style={{ paddingTop: "12px" }}>
+            <div style={{ paddingTop: "12px", overflowX: "auto" }}>
               <table className="wb-spec-table">
                 <thead>
                   <tr>
